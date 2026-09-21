@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="mediaqueries.css" />
+  </head>
+  <body>
+    <nav id="desktop-nav">
+      <div>
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+        </ul>
+      </div>
+    </nav>
+    <nav id="hamburger-nav">
+      <div class="logo">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</div>
+      <div class="hamburger-menu">
+        <div class="hamburger-icon" onclick="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <div class="menu-links">
+          <li><a href="#about" onclick="toggleMenu()">About</a></li>
+          <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+          <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+          <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Profile -->
+    <section id="profile">
+      <div class="section__pic-container">
+        <img src="./assets/profile-pic.jpg" alt="" />
+      </div>
+      <div class="section__text">
+        <p class="section__text__p1">Hello, I'm</p>
+        <h1 class="title">Petja Tukiainen</h1>
+        <p class="section__text__p2">Software Developer</p>
+
+        <div class="contact-info-upper-container">
+        <!--
+          <div class="contact-info-container">
+          <img
+            src="./assets/email.png"
+            alt="Email icon"
+            class="icon contact-icon email-icon"
+          />
+          <p><a href="">name@mail.com</a></p>
+        </div>
+        <div class="contact-info-container">
+          <img
+            src="./assets/phone.png"
+            alt="Phone icon"
+            class="icon contact-icon"
+          />
+          <p><a href="">000 0000000</a></p>
+        </div>
+        -->
+        <div class="contact-info-container">
+          <img
+            src="./assets/github.png"
+            alt="My Github profile"
+            class="icon"
+          />
+          <p><a href="">Github/Petja-t</a></p>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+      <p class="section__text__p1">Get To Know More</p>
+      <h1 class="title">About Me</h1>
+      <div><p class="section__text__p1">&nbsp;&nbsp;</p></div>
+      <div class="section-container">
+        <div class="about-details-container">
+          <div class="about-containers">
+            <div class="details-container">
+              <img
+                src="./assets/experience.png"
+                alt="Experience icon"
+                class="icon"
+              />
+              <h3>Experience</h3>
+              <p>+5 years solo game development experience<br/>2 years of school's educational projects</p>
+            </div>
+            <div class="details-container">
+              <img
+                src="./assets/education.png"
+                alt="Education icon"
+                class="icon"
+              />
+              <h3>Education</h3>
+              <p>Vocational ICT Software Developer<br/>Catering chef</p>
+            </div>
+          </div>
+          <div class="text-container">
+            <br/>
+            <p>
+              I am a 36-year-old software developer from Leppävirta, Finland.
+              I graduated as a software developer from Sakky's vocational school in the spring of 2025.
+              During my studies, I gained experience in various aspects of programming including: web development,
+              creating Windows applications with C# and completing two game development projects.
+              These projects helped me develop my programming skills and broaden my knowledge.
+            </p>
+            <br/>
+            <p>
+              In addition to my school projects, I have been independently making games for over 5 years using GameMaker.
+              GameMaker uses it's own progamming language GML, which is very similar to C-based languages.
+              Game development has also strengthened my ability to design and build systems through code,
+              as these projects often involve creating complex game mechanics.
+            </p>
+            <br/>
+            <p>
+              My technical skills extend beyond game development.
+              I am also good at maintaining computers and editing videos.
+              In my free time, I enjoy making game projects and also go outside with our dog.
+              Before transitioning to software development,
+              I worked in the food service industry over 6 years, and i have also Catering chef's degree.
+            </p>
+            <br/>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#experience'"
+      />
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <p class="section__text__p1">Explore My</p>
+      <h1 class="title">Experience</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          <div class="details-container">
+            <h2 class="experience-sub-title">Programming Languages</h2>
+            <div class="article-container">
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>HTML</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>CSS</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>PHP &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h3>
+                  <p>Basic</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>JavaScript</h3>
+                  <p>Basic</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>C# &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h3>
+                  <p>Basic</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>GML &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h3>
+                  <p>Advanced</p>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="details-container">
+            <h2 class="experience-sub-title">Development Tools and Environments</h2>
+            <div class="article-container">
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Visual Studio</h3>
+                  <p>Basic</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Visual Studio Code</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Hyper-V &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Office &nbsp;&nbsp;&nbsp;&nbsp;</h3>
+                  <p>Intermediate</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Game Maker</h3>
+                  <p>Advanced</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Unity &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h3>
+                  <p>Basic</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Wordpress &nbsp;</h3>
+                  <p>Basic</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>MySQL &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</h3>
+                  <p>Basic</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>Video Editing</h3>
+                  <p>Advanced</p>
+                </div>
+              </article>
+              <article>
+                <img
+                  src="./assets/checkmark.png"
+                  alt="Experience icon"
+                  class="icon"
+                />
+                <div>
+                  <h3>PC Maintenance</h3>
+                  <p>Advanced</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#projects'"
+      />
+    </section>
+
+    <!-- Projects -->
+    <div><p class="section__text__p1">&nbsp;&nbsp;</p></div>
+    <div><p class="section__text__p1">&nbsp;&nbsp;</p></div>
+    <div><p class="section__text__p1">&nbsp;&nbsp;</p></div>
+    <div><p class="section__text__p1">&nbsp;&nbsp;</p></div>
+
+    <section id="projects">
+      <p class="section__text__p1">Browse My Recent</p>
+      <h1 class="title">Projects</h1>
+      <div class="experience-details-container">
+        <div class="about-containers">
+          
+          <!-- Project 1 -->
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/project-1.png"
+                alt="Project 1"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Project Realm</h2>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                id="openModalBtn"
+              >
+                Read more
+              </button>
+              <!--
+              <button
+                class="btn btn-color-2 project-btn"
+                id="myButton3"
+                onclick=""
+              >
+                Github
+              </button>
+              -->
+            </div>
+          </div>
+
+          <!-- Project 1 Read more button -->
+          <div id="modal" class="modal">
+              <div class="modal-content">
+                  <span class="close" id="closeModalBtn">&times;</span>
+                  <div class="modal-body">
+                      <img src="./assets/project-1-1.png" alt="Image" class="modal-image">
+                      <div class="text-content">
+                          <h2>Project Realm</h2>
+                          <br>
+                          <p>Project Realm is a top-down procedural survival crafting game.
+                            Explore a mystic realm, gather resources, craft items, and build your own house.
+                            Meet mysterious characters and encounter unexpected world events.
+                            Play solo or team up with a friend in 2-player split-screen co-op.
+                            <br>
+                            <br>
+                            State: In development
+                            <br>
+                            Game Engine: GameMaker Studio 2
+                            <br>
+                          </p>
+                      </div>
+                  </div>
+              </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/project-2.png"
+                alt="Project 2"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">Wolves in the Butterfly Den</h2>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                id="openModalBtn2"
+              >
+                Read more
+              </button>
+              <!--
+              <button
+                class="btn btn-color-2 project-btn"
+                id="myButton2"
+                onclick=""
+              >
+                Live Demo
+              </button>
+              -->
+            </div>
+          </div>
+
+          <!-- Project 2 Read more button -->
+          <div id="modal2" class="modal2">
+              <div class="modal-content">
+                  <span class="close" id="closeModalBtn2">&times;</span>
+                  <div class="modal-body">
+                      <img src="./assets/project-2-1.png" alt="Image" class="modal-image">
+                      <div class="text-content">
+                         <h2>Wolves in the Butterfly Den</h2>
+                          <br>
+                          <p>Wolves in the Butterfly Den is a sokoban-style puzzle game,
+                            where players move different colored butterflies to their correct places.
+                            After that, a door opens and players can proceed to the next level.
+                            The game can be played solo or in two-player cooperative mode.
+                            <br>
+                            <br>
+                            State: Side project
+                            <br>
+                            Game Engine: GameMaker Studio 2
+                            <br>
+                          </p>
+                      </div>
+                  </div>
+              </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="details-container color-container">
+            <div class="article-container">
+              <img
+                src="./assets/project-3.png"
+                alt="Project 3"
+                class="project-img"
+              />
+            </div>
+            <h2 class="experience-sub-title project-title">A different dungeon</h2>
+            <div class="btn-container">
+              <button
+                class="btn btn-color-2 project-btn"
+                id="openModalBtn3"
+              >
+                Read more
+              </button>
+              <button
+                class="btn btn-color-2 project-btn"
+                id="myButton"
+                onclick="window.location.href='https://resonance-cascade.itch.io/dungeon'"
+              >
+                Play Demo
+              </button>
+            </div>
+          </div>
+
+          <!-- Project 3 Read more button -->
+          <div id="modal3" class="modal3">
+              <div class="modal-content">
+                  <span class="close" id="closeModalBtn3">&times;</span>
+                  <div class="modal-body">
+                      <div class="slider">
+                        <button class="slider-btn prev">&#10094;</button>
+                        <img src="./assets/project-3-1.png" alt="Project image" class="modal-image" id="sliderImage">
+                        <button class="slider-btn next">&#10095;</button>
+                      </div>
+                      <div class="text-content">
+                          <h2>A different dungeon</h2>
+                          <br>
+                          <p>A different dungeon is a simple 3D dungeon crawler with unusual combat mechanic and the ability to date enemies.
+                             In the game, the player gets to make choices according to their own playstyle.
+                             The player can also ask questions of enemies if managed win their hearts.
+                             Choose to fight or date through a very unique dungeon experience.
+                            <br>
+                            <br>
+                            State: First demo released!
+                            <br>
+                            Game Engine: GameMaker Studio 2
+                            <br>
+                            <br>
+                            <button
+                              class="btn btn-color-2 project-btn"
+                              id="myButton"
+                              onclick="window.location.href='https://resonance-cascade.itch.io/dungeon'"
+                              >
+                              Play Demo
+                          </button>
+                          </p>
+                      </div>
+                  </div>
+              </div>
+          </div>
+
+        </div>
+      </div>
+      <img
+        src="./assets/arrow.png"
+        alt="Arrow icon"
+        class="icon arrow"
+        onclick="location.href='./#contact'"
+      />
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <p class="section__text__p1">Get in Touch</p>
+      <h1 class="title">Contact Me</h1>
+      <div class="contact-info-upper-container">
+        <!--
+        <div class="contact-info-container">
+          <img
+            src="./assets/email.png"
+            alt="Email icon"
+            class="icon contact-icon email-icon"
+          />
+          <p><a href="">name@mail.com</a></p>
+        </div>
+        <div class="contact-info-container">
+          <img
+            src="./assets/phone.png"
+            alt="Phone icon"
+            class="icon contact-icon"
+          />
+          <p><a href="">000 0000000</a></p>
+        </div>
+        -->
+        <div class="contact-info-container">
+          <img
+            src="./assets/github.png"
+            alt="My Github profile"
+            class="icon"
+          />
+          <p><a href="">Github/Petja-t</a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <nav>
+        <div class="nav-links-container">
+          <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+          </ul>
+        </div>
+      </nav>
+      <p>Copyright &#169; 2026 Petja Tukiainen. All Rights Reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
